@@ -17,7 +17,7 @@ const translations = [
   ['.audience-note', '(For Koike Lab alumni and laboratory affiliates only)'],
   ['.schedule li:nth-child(2) p', 'Lunch break'],
   ['.schedule li:nth-child(3) h4', 'Final Lecture'],
-  ['.schedule li:nth-child(4) h4', 'Reception'],
+  ['.schedule li:nth-child(4) h4', 'Reception (Paid)'],
   ['.section-note', 'The schedule is tentative and subject to change. All times are Japan Standard Time (JST).'],
   ['.venue-details h3', 'Institute of Science Tokyo'],
   ['.hall', 'Digital Multi-purpose Hall, West Building 9'],
